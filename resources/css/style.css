@@ -1,0 +1,7 @@
+body{
+    background: 
+  url(../../public/homepage.jpg);
+  background-size: cover;
+  background-position: top;
+  background-repeat: no-repeat;
+}
